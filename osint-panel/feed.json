@@ -1,1 +1,281 @@
-PLACEHOLDER
+{
+  "actualizado": "2026-12-02",
+  "lote": "2026-12-02-QRO",
+  "prospectos": [
+    {
+      "nombre": "Mantenimiento de equipo industrial – Federico Peralta",
+      "telefono": "442 125 5407",
+      "whatsapp": "",
+      "email": "fimsa01@prodigy.net.mx",
+      "direccion": "Fray Martin de Porres, Felipe Carrillo Puerto, 76138 Santiago de Querétaro, Qro.",
+      "ubicacion": "Querétaro, Qro",
+      "evidencia": "https://empresas10.com/mantoindustrial/queretaro.php",
+      "fuente": "empresas10.com",
+      "notas": "Mantenimiento de equipo industrial"
+    },
+    {
+      "nombre": "Limpieza Industrial en Queretaro Sermib",
+      "telefono": "442 672 9151",
+      "whatsapp": "",
+      "email": "ventas@sermib.com.mx",
+      "direccion": "P.º Jurica 105-int. 33A, Jurica, 76100 Santiago de Querétaro, Qro.",
+      "ubicacion": "Querétaro, Qro",
+      "evidencia": "https://empresas10.com/mantoindustrial/queretaro.php",
+      "fuente": "empresas10.com",
+      "notas": "Limpieza industrial"
+    },
+    {
+      "nombre": "GELI Grupo Ecológico de Limpieza Industrial S.A. de C.V.",
+      "telefono": "442 214 1623",
+      "whatsapp": "",
+      "email": "veronica.lopez@grupogeli.com",
+      "direccion": "privada, General Lázaro Cárdenas, Estrella, 76030 Santiago de Querétaro, Qro.",
+      "ubicacion": "Querétaro, Qro",
+      "evidencia": "https://empresas10.com/mantoindustrial/queretaro.php",
+      "fuente": "empresas10.com",
+      "notas": "Limpieza industrial"
+    },
+    {
+      "nombre": "SyR CONSTRUCCIONES, S.A. DE C.V.",
+      "telefono": "442 215 4499",
+      "whatsapp": "",
+      "email": "ventas@syrconstrucciones.com",
+      "direccion": "Ley 6 de Enero 57, Casa Blanca, 76030 Santiago de Querétaro, Qro.",
+      "ubicacion": "Querétaro, Qro",
+      "evidencia": "https://empresas10.com/mantoindustrial/queretaro.php",
+      "fuente": "empresas10.com",
+      "notas": "Construcciones"
+    },
+    {
+      "nombre": "PROSII",
+      "telefono": "442 215 3646",
+      "whatsapp": "",
+      "email": "administracion@prosii.com.mx",
+      "direccion": "Océano Pacífico 239, San Antonio del Maurel, 76137 Santiago de Querétaro, Qro.",
+      "ubicacion": "Querétaro, Qro",
+      "evidencia": "https://empresas10.com/mantoindustrial/queretaro.php",
+      "fuente": "empresas10.com",
+      "notas": "Mantenimiento industrial"
+    },
+    {
+      "nombre": "Emi Eléctricos Y Mantenimiento Industrial, S.A. De C.V.",
+      "telefono": "442 592 6003",
+      "whatsapp": "",
+      "email": "info@emindustrial.com.mx",
+      "direccion": "santafe 108 B casa 25 nuevo capricho, 76230 Juriquilla, Qro.",
+      "ubicacion": "Querétaro, Qro",
+      "evidencia": "https://empresas10.com/mantoindustrial/queretaro.php",
+      "fuente": "empresas10.com",
+      "notas": "Eléctricos y mantenimiento industrial"
+    },
+    {
+      "nombre": "hm servicios industriales.com",
+      "telefono": "442 479 6588",
+      "whatsapp": "",
+      "email": "contacto@hmserviciosindustriales.com.mx",
+      "direccion": "C. Río Yaqui 807, Menchaca I, 76140 Santiago de Querétaro, Qro.",
+      "ubicacion": "Querétaro, Qro",
+      "evidencia": "https://empresas10.com/mantoindustrial/queretaro.php",
+      "fuente": "empresas10.com",
+      "notas": "Servicios industriales"
+    },
+    {
+      "nombre": "Comercializadora y Mantenimiento Ram-Her",
+      "telefono": "442 111 6674",
+      "whatsapp": "",
+      "email": "ramher.proyectos@comercializadoraymantenimientoramher.com",
+      "direccion": "Senda de Los Recuerdos 21, Milenio 3ra Secc, 76060 Santiago de Querétaro, Qro.",
+      "ubicacion": "Querétaro, Qro",
+      "evidencia": "https://empresas10.com/mantoindustrial/queretaro.php",
+      "fuente": "empresas10.com",
+      "notas": "Comercializadora y mantenimiento"
+    },
+    {
+      "nombre": "Maise",
+      "telefono": "442 410 5174",
+      "whatsapp": "",
+      "email": "ventas@maise.com.mx",
+      "direccion": "Benito Juárez 100, José María Arteaga, 76137 Santiago de Querétaro, Qro.",
+      "ubicacion": "Querétaro, Qro",
+      "evidencia": "https://empresas10.com/mantoindustrial/queretaro.php",
+      "fuente": "empresas10.com",
+      "notas": "Industrial"
+    },
+    {
+      "nombre": "Electricidad Industrial EINDUS",
+      "telefono": "442 243 2976",
+      "whatsapp": "",
+      "email": "contacto@eindus.com.mx",
+      "direccion": "Panaderos 65, San Pedrito Peñuelas I, 76148 Santiago de Querétaro, Qro.",
+      "ubicacion": "Querétaro, Qro",
+      "evidencia": "https://empresas10.com/mantoindustrial/queretaro.php",
+      "fuente": "empresas10.com",
+      "notas": "Electricidad industrial"
+    },
+    {
+      "nombre": "VACE Industrial",
+      "telefono": "442 365 5109",
+      "whatsapp": "",
+      "email": "alberto.valdez@vaceindustrial.com",
+      "direccion": "Bodega Interior 40 Micro Parque Industrial Navex Park, Santa María Magdalena No 108, 76137 Santiago de Querétaro, Qro.",
+      "ubicacion": "Querétaro, Qro",
+      "evidencia": "https://empresas10.com/mantoindustrial/queretaro.php",
+      "fuente": "empresas10.com",
+      "notas": "Industrial"
+    },
+    {
+      "nombre": "SERV INDUSTRIAL S.A DE C.V.",
+      "telefono": "442 248 2677",
+      "whatsapp": "",
+      "email": "contacto@serv-industrial.com",
+      "direccion": "Fray García de Salvatierra 207, Quintas del Marques, 76047 Santiago de Querétaro, Qro.",
+      "ubicacion": "Querétaro, Qro",
+      "evidencia": "https://empresas10.com/mantoindustrial/queretaro.php",
+      "fuente": "empresas10.com",
+      "notas": "Servicios industriales"
+    },
+    {
+      "nombre": "REYSA - Servicios de Grúas y Maniobras Profesionales",
+      "telefono": "442 413 3569",
+      "whatsapp": "",
+      "email": "",
+      "direccion": "CALLE 41 #520, Lomas de Casa Blanca, Querétaro, Querétaro",
+      "ubicacion": "Querétaro, Qro",
+      "evidencia": "https://www.yaloencontre.mx/buscar.php?estado=Queretaro&municipio=QUERETARO&var=Mantenimiento%20Industrial",
+      "fuente": "yaloencontre.mx",
+      "notas": "Grúas y maniobras"
+    },
+    {
+      "nombre": "LIMPIEZA PROFESIONAL COES DEL BAJÍO QUERÉTARO",
+      "telefono": "442 850 5359",
+      "whatsapp": "",
+      "email": "",
+      "direccion": "Calle La Fe #101, Fraccionamiento Modelo, Querétaro, Querétaro",
+      "ubicacion": "Querétaro, Qro",
+      "evidencia": "https://www.yaloencontre.mx/buscar.php?estado=Queretaro&municipio=QUERETARO&var=Mantenimiento%20Industrial",
+      "fuente": "yaloencontre.mx",
+      "notas": "Limpieza profesional industrial y residencial"
+    },
+    {
+      "nombre": "OLTEC - QUERÉTARO",
+      "telefono": "442 210 2433",
+      "whatsapp": "",
+      "email": "",
+      "direccion": "PASEO DE LA REPÚBLICA KM. 1320, JURIQUILLA, QUERETARO, Queretaro",
+      "ubicacion": "Querétaro, Qro",
+      "evidencia": "https://www.yaloencontre.mx/buscar.php?estado=Queretaro&municipio=QUERETARO&var=Mantenimiento%20Industrial",
+      "fuente": "yaloencontre.mx",
+      "notas": "Lubricantes y mantenimiento industrial"
+    },
+    {
+      "nombre": "AYABEL AUTOMATION",
+      "telefono": "442 641 9495",
+      "whatsapp": "",
+      "email": "",
+      "direccion": "APARICIONES #66, VILLAS DE GUADALUPE, QUERETARO, Queretaro",
+      "ubicacion": "Querétaro, Qro",
+      "evidencia": "https://www.yaloencontre.mx/buscar.php?estado=Queretaro&municipio=QUERETARO&var=Mantenimiento%20Industrial",
+      "fuente": "yaloencontre.mx",
+      "notas": "Automatización y mantenimiento de equipos industriales"
+    },
+    {
+      "nombre": "MIF INGENIERÍA",
+      "telefono": "442 113 0007",
+      "whatsapp": "",
+      "email": "",
+      "direccion": "SAN URIEL # 5001, PASEOS DE SAN MIGUEL, QUERETARO, Queretaro",
+      "ubicacion": "Querétaro, Qro",
+      "evidencia": "https://www.yaloencontre.mx/buscar.php?estado=Queretaro&municipio=QUERETARO&var=Mantenimiento%20Industrial",
+      "fuente": "yaloencontre.mx",
+      "notas": "Mantenimiento industrial y residencial general"
+    },
+    {
+      "nombre": "PARARRAYOS QUERETARO INGESCO",
+      "telefono": "442 210 0282",
+      "whatsapp": "",
+      "email": "",
+      "direccion": "AV. PROLONGACIÓN TECNOLÓGICO # 700 INT. 4, LOS GIRASOLES, QUERETARO, Queretaro",
+      "ubicacion": "Querétaro, Qro",
+      "evidencia": "https://www.yaloencontre.mx/buscar.php?estado=Queretaro&municipio=QUERETARO&var=Mantenimiento%20Industrial",
+      "fuente": "yaloencontre.mx",
+      "notas": "Instalación y mantenimiento de pararrayos"
+    },
+    {
+      "nombre": "HERRERÍA DE MANTENIMIENTO INDUSTRIAL FASE",
+      "telefono": "4421919445",
+      "whatsapp": "",
+      "email": "",
+      "direccion": "calle 1 número 13, Colonia FRANCISCO VILLA, Santiago de Querétaro, Qro. C.P. 76118",
+      "ubicacion": "Querétaro, Qro",
+      "evidencia": "https://pymes.org.mx/pyme/herreria-de-mantenimiento-industrial-fase-7db96efd.html",
+      "fuente": "pymes.org.mx",
+      "notas": "Herrería y mantenimiento industrial"
+    },
+    {
+      "nombre": "Ramirez Gonzalez Alejandro",
+      "telefono": "442 242 3811",
+      "whatsapp": "",
+      "email": "",
+      "direccion": "Del Bambú 23, El Carrizal, 76030 Santiago de Querétaro, Qro.",
+      "ubicacion": "Querétaro, Qro",
+      "evidencia": "https://empresas10.com/mantoindustrial/queretaro.php",
+      "fuente": "empresas10.com",
+      "notas": "Mantenimiento"
+    },
+    {
+      "nombre": "TECNOCONTROL EN SISTEMAS DE MANTENIMIENTO",
+      "telefono": "442 242 3725",
+      "whatsapp": "",
+      "email": "",
+      "direccion": "C. Oceano Indico 104-int 2, San Antonio del Maurel, 76137 Santiago de Querétaro, Qro.",
+      "ubicacion": "Querétaro, Qro",
+      "evidencia": "https://empresas10.com/mantoindustrial/queretaro.php",
+      "fuente": "empresas10.com",
+      "notas": "Sistemas de mantenimiento"
+    },
+    {
+      "nombre": "Reparacion maquinaria Industrial MR",
+      "telefono": "442 414 9302",
+      "whatsapp": "",
+      "email": "",
+      "direccion": "C. Cardenal 7-no.7, La Pradera, 76269 Santiago de Querétaro, Qro.",
+      "ubicacion": "Querétaro, Qro",
+      "evidencia": "https://empresas10.com/mantoindustrial/queretaro.php",
+      "fuente": "empresas10.com",
+      "notas": "Reparación maquinaria industrial"
+    },
+    {
+      "nombre": "MANTENIMIENTO QUERÉTARO",
+      "telefono": "442 719 8565",
+      "whatsapp": "",
+      "email": "",
+      "direccion": "C. Obreros, San Pedrito, Peñuelas, 76148 Santiago de Querétaro, Qro.",
+      "ubicacion": "Querétaro, Qro",
+      "evidencia": "https://empresas10.com/mantoindustrial/queretaro.php",
+      "fuente": "empresas10.com",
+      "notas": "Mantenimiento"
+    },
+    {
+      "nombre": "Comercializadora Ecoheat",
+      "telefono": "442 589 7751",
+      "whatsapp": "",
+      "email": "",
+      "direccion": "Circ, Cto. Moisés Solana #304 C, Colonia Rafael López, 76070 Santiago de Querétaro, Qro.",
+      "ubicacion": "Querétaro, Qro",
+      "evidencia": "https://empresas10.com/mantoindustrial/queretaro.php",
+      "fuente": "empresas10.com",
+      "notas": "Comercializadora"
+    },
+    {
+      "nombre": "Equipos, Máquinas y Repuestos Industriales",
+      "telefono": "442 214 1514",
+      "whatsapp": "",
+      "email": "",
+      "direccion": "C. Carlos Septién García 44, Cimatario, 76030 Santiago de Querétaro, Qro.",
+      "ubicacion": "Querétaro, Qro",
+      "evidencia": "https://empresas10.com/mantoindustrial/queretaro.php",
+      "fuente": "empresas10.com",
+      "notas": "Equipos y repuestos industriales"
+    }
+  ]
+}
